@@ -1,6 +1,7 @@
 <?php
-//MySQL credentails
-define("DBUSER","root");
-define("DBPASSWORD","root");
-define("DBDATABASE","bnb");
+// MySQL credentials
+define("DBHOST", "localhost");
+define("DBUSER", "root");
+define("DBPASSWORD", "root");
+define("DBDATABASE", "bnb");
 ?>
